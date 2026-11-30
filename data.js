@@ -1,6 +1,6 @@
 window.julelopet = {
   "year": 2026,
-  "updatedAt": "2026-11-29T10:50:06+01:00",
+  "updatedAt": "2026-11-30T02:22:57+01:00",
   "participants": [
     {
       "name": "Christina Nilsen",
@@ -413,6 +413,42 @@ window.julelopet = {
     {
       "name": "Tord Joranger",
       "start": "10:45"
+    },
+    {
+      "name": "Christer Husvæg",
+      "start": "11:06"
+    },
+    {
+      "name": "Einar Gjelsvik",
+      "start": "11:08"
+    },
+    {
+      "name": "Selma Gjelsvik Steigen",
+      "start": "10:55"
+    },
+    {
+      "name": "Brage Grindeland",
+      "start": "10:50"
+    },
+    {
+      "name": "Arne Gabriel Lindtner",
+      "start": "11:10"
+    },
+    {
+      "name": "Håvard Sønnesyn",
+      "start": "11:04"
+    },
+    {
+      "name": "Vegard Eltervåg",
+      "start": "11:03"
+    },
+    {
+      "name": "Trine Lauvsnes",
+      "start": "10:50"
+    },
+    {
+      "name": "Petter Nuland",
+      "start": "10:55"
     }
   ],
   "donations": [
@@ -426,7 +462,7 @@ window.julelopet = {
     },
     {
       "year": 2026,
-      "total": 11791
+      "total": 13441
     }
   ]
 };
