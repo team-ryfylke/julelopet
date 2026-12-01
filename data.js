@@ -1,6 +1,6 @@
 window.julelopet = {
   "year": 2026,
-  "updatedAt": "2026-12-01T11:50:28+01:00",
+  "updatedAt": "2026-12-01T12:50:30+01:00",
   "participants": [
     {
       "name": "Christina Nilsen",
@@ -509,6 +509,26 @@ window.julelopet = {
     {
       "name": "Tina Rødland",
       "start": "10:45"
+    },
+    {
+      "name": "Johanne Kommedal",
+      "start": "10:52"
+    },
+    {
+      "name": "Josefine Kommedal",
+      "start": "10:52"
+    },
+    {
+      "name": "Kasper Kommedal",
+      "start": "11:10"
+    },
+    {
+      "name": "Sofie Kommedal",
+      "start": "10:52"
+    },
+    {
+      "name": "Ørjan Kommedal",
+      "start": "11:10"
     }
   ],
   "donations": [
@@ -522,7 +542,7 @@ window.julelopet = {
     },
     {
       "year": 2026,
-      "total": 16191
+      "total": 16441
     }
   ]
 };
