@@ -1,85 +1,57 @@
 window.julelopet = {
   "year": 2026,
-  "updatedAt": "2026-12-08T18:50:20+01:00",
+  "updatedAt": "2026-12-11T16:48:41+01:00",
   "participants": [
     {
-      "name": "Marie Havnen",
-      "start": "10:30"
-    },
-    {
-      "name": "Malin Kleveland Madland",
-      "start": "10:40"
-    },
-    {
-      "name": "Margrethe Fisketjønn",
-      "start": "10:40"
-    },
-    {
-      "name": "Mio Kleveland Madland",
-      "start": "10:40"
-    },
-    {
-      "name": "Tore Kleveland Madland",
-      "start": "10:40"
-    },
-    {
-      "name": "Trine Midthassel",
-      "start": "10:40"
-    },
-    {
-      "name": "Anders Tangen",
-      "start": "10:45"
-    },
-    {
-      "name": "Anders Tangen",
-      "start": "10:45"
-    },
-    {
-      "name": "Anders Tangen",
-      "start": "10:45"
-    },
-    {
-      "name": "Brit Randulff",
-      "start": "10:45"
-    },
-    {
-      "name": "Elise Husebø",
-      "start": "10:45"
-    },
-    {
-      "name": "Ellen Rekve",
-      "start": "10:45"
-    },
-    {
-      "name": "Helen Leary",
-      "start": "10:45"
-    },
-    {
-      "name": "Petter Arnesen",
-      "start": "10:45"
-    },
-    {
-      "name": "Stein Ove Bjånes",
-      "start": "10:45"
-    },
-    {
-      "name": "Stine Helgesen Fiskå",
-      "start": "10:45"
-    },
-    {
-      "name": "Tina Rødland",
-      "start": "10:45"
-    },
-    {
-      "name": "Tord Joranger",
-      "start": "10:45"
-    },
-    {
-      "name": "Alf Kaasen",
+      "name": "Christina Nilsen",
       "start": "10:50"
     },
     {
-      "name": "Annethe Vik",
+      "name": "Anders Underbakke",
+      "start": "11:06"
+    },
+    {
+      "name": "Lena Underbakke",
+      "start": "10:52"
+    },
+    {
+      "name": "Bjørn Landråk",
+      "start": "11:08"
+    },
+    {
+      "name": "Ingrid Landråk",
+      "start": "10:59"
+    },
+    {
+      "name": "Tore Rasmussen",
+      "start": "11:03"
+    },
+    {
+      "name": "Bendik Kettle",
+      "start": "11:13"
+    },
+    {
+      "name": "Roar Børresen",
+      "start": "11:00"
+    },
+    {
+      "name": "Ørjan Årthun",
+      "start": "11:09"
+    },
+    {
+      "name": "Hanna Kirkeli",
+      "start": "11:00"
+    },
+    {
+      "name": "Elly Martine Thunheim Aasbø",
+      "start": "11:02"
+    },
+    {
+      "name": "Kim Thunheim",
+      "start": "11:02"
+    },
+    {
+      "name": "Hanne Randulff Stein",
       "start": "10:50"
     },
     {
@@ -87,51 +59,23 @@ window.julelopet = {
       "start": "10:50"
     },
     {
-      "name": "Brage Grindeland",
-      "start": "10:50"
+      "name": "Anders MælandNilsen",
+      "start": "11:00"
     },
     {
-      "name": "Charlotte Sæland",
-      "start": "10:50"
+      "name": "Magnus MælandNilsen",
+      "start": "11:00"
     },
     {
-      "name": "Christina Nilsen",
-      "start": "10:50"
+      "name": "Kalle MælandNilsen",
+      "start": "11:00"
     },
     {
-      "name": "Cornelius Vik",
-      "start": "10:50"
-    },
-    {
-      "name": "Hanne Randulff Stein",
-      "start": "10:50"
-    },
-    {
-      "name": "Hege Myhrer",
-      "start": "10:50"
+      "name": "Edvard Gilje Grøsvik",
+      "start": "11:08"
     },
     {
       "name": "Hege Støle",
-      "start": "10:50"
-    },
-    {
-      "name": "Hilde Cecilie Faltinsen",
-      "start": "10:50"
-    },
-    {
-      "name": "Ioana Arghir Feedt",
-      "start": "10:50"
-    },
-    {
-      "name": "Jan Arild Wathne",
-      "start": "10:50"
-    },
-    {
-      "name": "Kjell Skappel",
-      "start": "10:50"
-    },
-    {
-      "name": "Kristina Myklebost",
       "start": "10:50"
     },
     {
@@ -139,11 +83,47 @@ window.julelopet = {
       "start": "10:50"
     },
     {
-      "name": "Leonard Vik",
+      "name": "Daniel Cowling",
+      "start": "11:02"
+    },
+    {
+      "name": "Sjur Lea",
+      "start": "10:58"
+    },
+    {
+      "name": "Åse Samuelsen",
+      "start": "10:55"
+    },
+    {
+      "name": "Øyvind Røkenes",
+      "start": "10:55"
+    },
+    {
+      "name": "Thomas Kopreitan",
+      "start": "11:08"
+    },
+    {
+      "name": "Pia Kalsheim Harstad",
       "start": "10:50"
     },
     {
-      "name": "Marie Nøkling",
+      "name": "Simon Leary",
+      "start": "11:06"
+    },
+    {
+      "name": "Hege Myhrer",
+      "start": "10:50"
+    },
+    {
+      "name": "Alf Kaasen",
+      "start": "10:50"
+    },
+    {
+      "name": "Idar Goa",
+      "start": "10:56"
+    },
+    {
+      "name": "Kristina Myklebost",
       "start": "10:50"
     },
     {
@@ -155,44 +135,380 @@ window.julelopet = {
       "start": "10:50"
     },
     {
-      "name": "Pia Kalsheim Harstad",
-      "start": "10:50"
+      "name": "Lars Melkild",
+      "start": "11:03"
     },
     {
-      "name": "Rebekka Brockmann",
-      "start": "10:50"
+      "name": "Helen Leary",
+      "start": "10:45"
     },
     {
-      "name": "Sigbjørn Egeland",
-      "start": "10:50"
+      "name": "Anders Tangen",
+      "start": "10:45"
     },
     {
-      "name": "Trine Lauvsnes",
-      "start": "10:50"
+      "name": "Anders Tangen",
+      "start": "10:45"
     },
     {
-      "name": "Veslemøy Kivle",
-      "start": "10:50"
+      "name": "Anders Tangen",
+      "start": "10:45"
     },
     {
-      "name": "Amalie Helgsen Fiskå",
-      "start": "10:51"
+      "name": "Pål Storerud",
+      "start": "10:55"
     },
     {
-      "name": "Annine S Johannessen",
-      "start": "10:51"
+      "name": "Espen Chapman",
+      "start": "11:13"
     },
     {
-      "name": "Martin Fisketjønn",
-      "start": "10:51"
+      "name": "Mona Moss-Iversen",
+      "start": "10:55"
+    },
+    {
+      "name": "Gabriel Malm",
+      "start": "11:00"
+    },
+    {
+      "name": "Alf-Erik Malm",
+      "start": "11:00"
+    },
+    {
+      "name": "Fredrik Paulsen",
+      "start": "11:04"
+    },
+    {
+      "name": "Silje Paulsen",
+      "start": "11:04"
+    },
+    {
+      "name": "Per Paulsen",
+      "start": "11:06"
+    },
+    {
+      "name": "Kjell Harald Thornes",
+      "start": "11:00"
+    },
+    {
+      "name": "Kari Østerli Frafjord",
+      "start": "10:57"
+    },
+    {
+      "name": "Trine Midthassel",
+      "start": "10:40"
+    },
+    {
+      "name": "Tiki Celine Midthassel",
+      "start": "11:00"
+    },
+    {
+      "name": "Vilde Marie Nystrøm",
+      "start": "10:55"
+    },
+    {
+      "name": "Alf Håkon Haugland",
+      "start": "10:58"
+    },
+    {
+      "name": "Sebastian Grøsvik",
+      "start": "11:02"
+    },
+    {
+      "name": "Christoffer Bigseth Olsen",
+      "start": "11:06"
+    },
+    {
+      "name": "Håkon Monan Husebø",
+      "start": "11:03"
+    },
+    {
+      "name": "Henriette Monan Husebø",
+      "start": "10:52"
+    },
+    {
+      "name": "Bjørn Helge Husebø",
+      "start": "11:03"
+    },
+    {
+      "name": "Stig Helland",
+      "start": "11:06"
+    },
+    {
+      "name": "Anders Idsø",
+      "start": "11:10"
+    },
+    {
+      "name": "Jørn Tveit",
+      "start": "11:04"
+    },
+    {
+      "name": "Stian Haugen",
+      "start": "11:05"
+    },
+    {
+      "name": "Kristine Morsund",
+      "start": "11:01"
+    },
+    {
+      "name": "Tor Christian Kiønig Mæaland",
+      "start": "10:57"
+    },
+    {
+      "name": "Brit Randulff",
+      "start": "10:45"
     },
     {
       "name": "Erik Haaland",
       "start": "10:52"
     },
     {
-      "name": "Henriette Monan Husebø",
+      "name": "Charlotte Sæland",
+      "start": "10:50"
+    },
+    {
+      "name": "Mio Kleveland Madland",
+      "start": "10:40"
+    },
+    {
+      "name": "Malin Kleveland Madland",
+      "start": "10:40"
+    },
+    {
+      "name": "Tore Kleveland Madland",
+      "start": "10:40"
+    },
+    {
+      "name": "Ingebret Stana",
+      "start": "11:00"
+    },
+    {
+      "name": "Edvard Hansgaard Iversen",
+      "start": "11:00"
+    },
+    {
+      "name": "Eirik Iversen",
+      "start": "11:00"
+    },
+    {
+      "name": "Charlie Hansgaard Iversen",
+      "start": "11:00"
+    },
+    {
+      "name": "Tony Johansen",
       "start": "10:52"
+    },
+    {
+      "name": "Monica Regine Romstad",
+      "start": "10:52"
+    },
+    {
+      "name": "Thomas Romstad",
+      "start": "10:56"
+    },
+    {
+      "name": "Petter Arnesen",
+      "start": "10:45"
+    },
+    {
+      "name": "Bjørn Helge Husebø",
+      "start": "10:55"
+    },
+    {
+      "name": "Elise Husebø",
+      "start": "10:45"
+    },
+    {
+      "name": "Geir Lindtner",
+      "start": "11:06"
+    },
+    {
+      "name": "Max Martin Soma",
+      "start": "11:00"
+    },
+    {
+      "name": "Paul magnus Heggland",
+      "start": "11:00"
+    },
+    {
+      "name": "Eirik Andersen",
+      "start": "11:00"
+    },
+    {
+      "name": "Sigbjørn Egeland",
+      "start": "10:50"
+    },
+    {
+      "name": "Aksel Joranger",
+      "start": "10:55"
+    },
+    {
+      "name": "Ellen Rekve",
+      "start": "10:45"
+    },
+    {
+      "name": "Mariette Abrahamsson",
+      "start": "10:52"
+    },
+    {
+      "name": "Bård Kloster",
+      "start": "11:10"
+    },
+    {
+      "name": "Monika Kolnes Goa",
+      "start": "10:56"
+    },
+    {
+      "name": "Adrian Nilsen-Heggelund",
+      "start": "11:08"
+    },
+    {
+      "name": "Nina Eltervaag",
+      "start": "10:52"
+    },
+    {
+      "name": "Lucas Ims",
+      "start": "10:52"
+    },
+    {
+      "name": "Noah Madsen",
+      "start": "11:00"
+    },
+    {
+      "name": "Stine Helgesen Fiskå",
+      "start": "10:45"
+    },
+    {
+      "name": "Amalie Helgsen Fiskå",
+      "start": "10:51"
+    },
+    {
+      "name": "Henning Mehus",
+      "start": "11:00"
+    },
+    {
+      "name": "Veslemøy Kivle",
+      "start": "10:50"
+    },
+    {
+      "name": "Marie Nøkling",
+      "start": "10:50"
+    },
+    {
+      "name": "Richard Fiskå",
+      "start": "10:55"
+    },
+    {
+      "name": "André Kristoffersen",
+      "start": "10:55"
+    },
+    {
+      "name": "Per-Christian bårholm",
+      "start": "11:13"
+    },
+    {
+      "name": "Marie Havnen",
+      "start": "10:30"
+    },
+    {
+      "name": "Tord Joranger",
+      "start": "10:45"
+    },
+    {
+      "name": "Christer Husvæg",
+      "start": "11:06"
+    },
+    {
+      "name": "Einar Gjelsvik",
+      "start": "11:08"
+    },
+    {
+      "name": "Selma Gjelsvik Steigen",
+      "start": "10:55"
+    },
+    {
+      "name": "Brage Grindeland",
+      "start": "10:50"
+    },
+    {
+      "name": "Arne Gabriel Lindtner",
+      "start": "11:10"
+    },
+    {
+      "name": "Håvard Sønnesyn",
+      "start": "11:04"
+    },
+    {
+      "name": "Vegard Eltervåg",
+      "start": "11:03"
+    },
+    {
+      "name": "Trine Lauvsnes",
+      "start": "10:50"
+    },
+    {
+      "name": "Petter Nuland",
+      "start": "10:55"
+    },
+    {
+      "name": "Henrik Braune",
+      "start": "11:05"
+    },
+    {
+      "name": "Dag Hermann Abeland",
+      "start": "11:00"
+    },
+    {
+      "name": "Erling Angeltveit",
+      "start": "11:05"
+    },
+    {
+      "name": "Rasmus Pedersen",
+      "start": "11:02"
+    },
+    {
+      "name": "Flemming Myrvang",
+      "start": "11:02"
+    },
+    {
+      "name": "Anders karl Revheim jacobsen",
+      "start": "10:55"
+    },
+    {
+      "name": "Anders karl Revheim jacobsen",
+      "start": "11:00"
+    },
+    {
+      "name": "Stein Ove Bjånes",
+      "start": "10:45"
+    },
+    {
+      "name": "Kjell Skappel",
+      "start": "10:50"
+    },
+    {
+      "name": "Leonard Vik",
+      "start": "10:50"
+    },
+    {
+      "name": "Cornelius Vik",
+      "start": "10:50"
+    },
+    {
+      "name": "Annethe Vik",
+      "start": "10:50"
+    },
+    {
+      "name": "Sondre Helgesen Fiskå",
+      "start": "11:02"
+    },
+    {
+      "name": "Ole Thomas Rødland",
+      "start": "11:00"
+    },
+    {
+      "name": "Tina Rødland",
+      "start": "10:45"
     },
     {
       "name": "Johanne Kommedal",
@@ -203,67 +519,51 @@ window.julelopet = {
       "start": "10:52"
     },
     {
-      "name": "Lena Underbakke",
-      "start": "10:52"
-    },
-    {
-      "name": "Lucas Ims",
-      "start": "10:52"
-    },
-    {
-      "name": "Mariette Abrahamsson",
-      "start": "10:52"
-    },
-    {
-      "name": "Monica Regine Romstad",
-      "start": "10:52"
-    },
-    {
-      "name": "Nina Eltervaag",
-      "start": "10:52"
+      "name": "Kasper Kommedal",
+      "start": "11:10"
     },
     {
       "name": "Sofie Kommedal",
       "start": "10:52"
     },
     {
-      "name": "Tony Johansen",
-      "start": "10:52"
+      "name": "Ørjan Kommedal",
+      "start": "11:10"
     },
     {
-      "name": "Maren Tysse",
-      "start": "10:53"
-    },
-    {
-      "name": "Geir Ståle Meløy",
-      "start": "10:54"
+      "name": "Hilde Cecilie Faltinsen",
+      "start": "10:50"
     },
     {
       "name": "Agnes Kahlbom Wathne",
       "start": "10:55"
     },
     {
-      "name": "Aksel Joranger",
-      "start": "10:55"
+      "name": "Jan Arild Wathne",
+      "start": "10:50"
     },
     {
-      "name": "Anders karl Revheim jacobsen",
-      "start": "10:55"
+      "name": "Jonas Odland",
+      "start": "11:01"
     },
     {
-      "name": "André Kristoffersen",
-      "start": "10:55"
+      "name": "Geir Ståle Meløy",
+      "start": "10:54"
     },
     {
-      "name": "Åse Samuelsen",
-      "start": "10:55"
+      "name": "Magnus Emil Meløy",
+      "start": "11:08"
     },
     {
-      "name": "Bjørn Helge Husebø",
-      "start": "10:55"
+      "name": "Jakob Svane",
+      "start": "11:06"
     },
     {
-      "name": "Elisabeth Tiberg",
+      "name": "Annine S Johannessen",
+      "start": "10:51"
+    },
+    {
+      "name": "Stefan PIRNBACHER",
       "start": "10:55"
     },
     {
@@ -271,127 +571,51 @@ window.julelopet = {
       "start": "10:55"
     },
     {
-      "name": "Mona Moss-Iversen",
+      "name": "Matias Ellingsen",
+      "start": "11:07"
+    },
+    {
+      "name": "Elisabeth Tiberg",
       "start": "10:55"
     },
     {
-      "name": "Øyvind Røkenes",
-      "start": "10:55"
+      "name": "Reimar Berge",
+      "start": "11:13"
     },
     {
-      "name": "Pål Storerud",
-      "start": "10:55"
+      "name": "Margrethe Fisketjønn",
+      "start": "10:40"
     },
     {
-      "name": "Petter Nuland",
-      "start": "10:55"
+      "name": "Martin Fisketjønn",
+      "start": "10:51"
     },
     {
-      "name": "Richard Fiskå",
-      "start": "10:55"
+      "name": "IEVGEN KALINOVSKYI",
+      "start": "11:06"
     },
     {
-      "name": "Selma Gjelsvik Steigen",
-      "start": "10:55"
+      "name": "Maren Tysse",
+      "start": "10:53"
     },
     {
-      "name": "Stefan PIRNBACHER",
-      "start": "10:55"
+      "name": "Peter Chapman",
+      "start": "11:02"
     },
     {
-      "name": "Vilde Marie Nystrøm",
-      "start": "10:55"
-    },
-    {
-      "name": "Idar Goa",
-      "start": "10:56"
-    },
-    {
-      "name": "Monika Kolnes Goa",
-      "start": "10:56"
-    },
-    {
-      "name": "Thomas Romstad",
-      "start": "10:56"
-    },
-    {
-      "name": "Kari Østerli Frafjord",
-      "start": "10:57"
-    },
-    {
-      "name": "Tor Christian Kiønig Mæaland",
-      "start": "10:57"
-    },
-    {
-      "name": "Alf Håkon Haugland",
-      "start": "10:58"
-    },
-    {
-      "name": "Sjur Lea",
-      "start": "10:58"
-    },
-    {
-      "name": "Ingrid Landråk",
-      "start": "10:59"
-    },
-    {
-      "name": "Alf-Erik Malm",
-      "start": "11:00"
-    },
-    {
-      "name": "Anders karl Revheim jacobsen",
-      "start": "11:00"
-    },
-    {
-      "name": "Anders MælandNilsen",
-      "start": "11:00"
-    },
-    {
-      "name": "Charlie Hansgaard Iversen",
-      "start": "11:00"
-    },
-    {
-      "name": "Dag Hermann Abeland",
-      "start": "11:00"
-    },
-    {
-      "name": "Edvard Hansgaard Iversen",
-      "start": "11:00"
-    },
-    {
-      "name": "Eirik Andersen",
-      "start": "11:00"
+      "name": "Rebekka Brockmann",
+      "start": "10:50"
     },
     {
       "name": "Eirik Feedt",
       "start": "11:00"
     },
     {
-      "name": "Eirik Iversen",
-      "start": "11:00"
+      "name": "Ioana Arghir Feedt",
+      "start": "10:50"
     },
     {
-      "name": "Gabriel Malm",
-      "start": "11:00"
-    },
-    {
-      "name": "Hanna Kirkeli",
-      "start": "11:00"
-    },
-    {
-      "name": "Henning Mehus",
-      "start": "11:00"
-    },
-    {
-      "name": "Ingebret Stana",
-      "start": "11:00"
-    },
-    {
-      "name": "Kalle MælandNilsen",
-      "start": "11:00"
-    },
-    {
-      "name": "Kjell Harald Thornes",
+      "name": "Marie Haas",
       "start": "11:00"
     },
     {
@@ -399,228 +623,52 @@ window.julelopet = {
       "start": "11:00"
     },
     {
-      "name": "Magnus MælandNilsen",
-      "start": "11:00"
-    },
-    {
-      "name": "Marie Haas",
-      "start": "11:00"
-    },
-    {
-      "name": "Max Martin Soma",
-      "start": "11:00"
-    },
-    {
-      "name": "Noah Madsen",
-      "start": "11:00"
-    },
-    {
-      "name": "Ole Thomas Rødland",
-      "start": "11:00"
-    },
-    {
-      "name": "Paul magnus Heggland",
-      "start": "11:00"
-    },
-    {
-      "name": "Roar Børresen",
-      "start": "11:00"
-    },
-    {
-      "name": "Tiki Celine Midthassel",
-      "start": "11:00"
-    },
-    {
-      "name": "Jonas Odland",
-      "start": "11:01"
-    },
-    {
-      "name": "Kristine Morsund",
-      "start": "11:01"
-    },
-    {
-      "name": "Daniel Cowling",
-      "start": "11:02"
-    },
-    {
-      "name": "Elly Martine Thunheim Aasbø",
-      "start": "11:02"
-    },
-    {
-      "name": "Flemming Myrvang",
-      "start": "11:02"
-    },
-    {
-      "name": "Kim Thunheim",
-      "start": "11:02"
-    },
-    {
-      "name": "Peter Chapman",
-      "start": "11:02"
-    },
-    {
-      "name": "Rasmus Pedersen",
-      "start": "11:02"
-    },
-    {
-      "name": "Sebastian Grøsvik",
-      "start": "11:02"
-    },
-    {
-      "name": "Sondre Helgesen Fiskå",
-      "start": "11:02"
-    },
-    {
-      "name": "Bjørn Helge Husebø",
-      "start": "11:03"
-    },
-    {
-      "name": "Håkon Monan Husebø",
-      "start": "11:03"
-    },
-    {
-      "name": "Lars Melkild",
-      "start": "11:03"
-    },
-    {
-      "name": "Tore Rasmussen",
-      "start": "11:03"
-    },
-    {
-      "name": "Vegard Eltervåg",
-      "start": "11:03"
-    },
-    {
-      "name": "Fredrik Paulsen",
-      "start": "11:04"
-    },
-    {
-      "name": "Håvard Sønnesyn",
-      "start": "11:04"
-    },
-    {
-      "name": "Jørn Tveit",
-      "start": "11:04"
-    },
-    {
-      "name": "Silje Paulsen",
-      "start": "11:04"
-    },
-    {
-      "name": "Erling Angeltveit",
-      "start": "11:05"
-    },
-    {
-      "name": "Henrik Braune",
-      "start": "11:05"
-    },
-    {
-      "name": "Stian Haugen",
-      "start": "11:05"
-    },
-    {
-      "name": "Anders Underbakke",
-      "start": "11:06"
-    },
-    {
-      "name": "Christer Husvæg",
-      "start": "11:06"
-    },
-    {
-      "name": "Christoffer Bigseth Olsen",
-      "start": "11:06"
-    },
-    {
-      "name": "Geir Lindtner",
-      "start": "11:06"
-    },
-    {
-      "name": "IEVGEN KALINOVSKYI",
-      "start": "11:06"
-    },
-    {
-      "name": "Jakob Svane",
-      "start": "11:06"
-    },
-    {
-      "name": "Per Paulsen",
-      "start": "11:06"
-    },
-    {
-      "name": "Simon Leary",
-      "start": "11:06"
-    },
-    {
-      "name": "Stig Helland",
-      "start": "11:06"
-    },
-    {
-      "name": "Matias Ellingsen",
-      "start": "11:07"
-    },
-    {
-      "name": "Adrian Nilsen-Heggelund",
+      "name": "Adele Norheim Henriksen",
       "start": "11:08"
     },
     {
-      "name": "Bjørn Landråk",
-      "start": "11:08"
+      "name": "Maria Edith Rege",
+      "start": "10:50"
     },
     {
-      "name": "Edvard Gilje Grøsvik",
-      "start": "11:08"
+      "name": "Kristine Wesche",
+      "start": "10:55"
     },
     {
-      "name": "Einar Gjelsvik",
-      "start": "11:08"
+      "name": "Kristin Henna Hagen",
+      "start": "11:00"
     },
     {
-      "name": "Magnus Emil Meløy",
-      "start": "11:08"
+      "name": "Amalie Kivijarvi",
+      "start": "10:45"
     },
     {
-      "name": "Thomas Kopreitan",
-      "start": "11:08"
+      "name": "Tonje Idland",
+      "start": "10:50"
     },
     {
-      "name": "Ørjan Årthun",
-      "start": "11:09"
+      "name": "Jørgen Idland Kvinlaug",
+      "start": "10:50"
     },
     {
-      "name": "Anders Idsø",
-      "start": "11:10"
+      "name": "Henning Kvinlaug",
+      "start": "10:50"
     },
     {
-      "name": "Arne Gabriel Lindtner",
-      "start": "11:10"
+      "name": "Mads Idland Kvinlaug",
+      "start": "10:50"
     },
     {
-      "name": "Bård Kloster",
-      "start": "11:10"
+      "name": "Ulla Idland Kvinlaug",
+      "start": "10:50"
     },
     {
-      "name": "Kasper Kommedal",
-      "start": "11:10"
+      "name": "Eirik Duesten",
+      "start": "10:55"
     },
     {
-      "name": "Ørjan Kommedal",
-      "start": "11:10"
-    },
-    {
-      "name": "Bendik Kettle",
-      "start": "11:13"
-    },
-    {
-      "name": "Espen Chapman",
-      "start": "11:13"
-    },
-    {
-      "name": "Per-Christian bårholm",
-      "start": "11:13"
-    },
-    {
-      "name": "Reimar Berge",
-      "start": "11:13"
+      "name": "Nora Duesten",
+      "start": "10:55"
     }
   ],
   "donations": [
@@ -634,7 +682,7 @@ window.julelopet = {
     },
     {
       "year": 2026,
-      "total": 19292.0
+      "total": 20593.0
     }
   ]
 };
