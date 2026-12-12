@@ -1,6 +1,6 @@
 window.julelopet = {
   "year": 2026,
-  "updatedAt": "2026-12-12T11:50:09+01:00",
+  "updatedAt": "2026-12-12T12:50:12+01:00",
   "participants": [
     {
       "name": "Christina Nilsen",
@@ -685,6 +685,10 @@ window.julelopet = {
     {
       "name": "Håvard Eggen Kristensen",
       "start": "11:08"
+    },
+    {
+      "name": "Marius Johansson",
+      "start": "11:03"
     }
   ],
   "donations": [
@@ -698,7 +702,7 @@ window.julelopet = {
     },
     {
       "year": 2026,
-      "total": 20893
+      "total": 20943
     }
   ]
 };
