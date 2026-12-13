@@ -1,6 +1,6 @@
 window.julelopet = {
   "year": 2026,
-  "updatedAt": "2026-12-13T16:50:20+01:00",
+  "updatedAt": "2026-12-13T17:50:20+01:00",
   "participants": [
     {
       "name": "Christina Nilsen",
