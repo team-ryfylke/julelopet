@@ -1,6 +1,6 @@
 window.julelopet = {
   "year": 2026,
-  "updatedAt": "2026-12-12T22:50:21+01:00",
+  "updatedAt": "2026-12-13T06:50:32+01:00",
   "participants": [
     {
       "name": "Christina Nilsen",
@@ -701,6 +701,10 @@ window.julelopet = {
     {
       "name": "Tamara Nystrøm",
       "start": "10:45"
+    },
+    {
+      "name": "Victoria Peck Skjerpe Peck Skjerpe",
+      "start": "10:25"
     }
   ],
   "donations": [
@@ -714,7 +718,7 @@ window.julelopet = {
     },
     {
       "year": 2026,
-      "total": 21693
+      "total": 21793
     }
   ]
 };
