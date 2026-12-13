@@ -1,6 +1,6 @@
 window.julelopet = {
   "year": 2026,
-  "updatedAt": "2026-12-13T09:50:07+01:00",
+  "updatedAt": "2026-12-13T10:50:07+01:00",
   "participants": [
     {
       "name": "Christina Nilsen",
@@ -705,6 +705,18 @@ window.julelopet = {
     {
       "name": "Victoria Peck Skjerpe Peck Skjerpe",
       "start": "10:25"
+    },
+    {
+      "name": "Thea Boge",
+      "start": "11:01"
+    },
+    {
+      "name": "Magnus Boge",
+      "start": "11:04"
+    },
+    {
+      "name": "Rune Boge",
+      "start": "11:06"
     }
   ],
   "donations": [
@@ -718,7 +730,7 @@ window.julelopet = {
     },
     {
       "year": 2026,
-      "total": 21793
+      "total": 22093
     }
   ]
 };
