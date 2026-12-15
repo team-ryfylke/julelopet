@@ -1,6 +1,6 @@
 window.julelopet = {
   "year": 2026,
-  "updatedAt": "2026-12-15T20:50:05+01:00",
+  "updatedAt": "2026-12-15T21:50:05+01:00",
   "participants": [
     {
       "name": "Christina Nilsen",
@@ -773,6 +773,18 @@ window.julelopet = {
     {
       "name": "Kamilla Haga Mork",
       "start": "10:50"
+    },
+    {
+      "name": "Joar Larsen",
+      "start": "10:59"
+    },
+    {
+      "name": "Jan Åge Greger",
+      "start": "11:00"
+    },
+    {
+      "name": "Morten Loug Hansen",
+      "start": "11:00"
     }
   ],
   "donations": [
@@ -786,7 +798,7 @@ window.julelopet = {
     },
     {
       "year": 2026,
-      "total": 23146
+      "total": 23297
     }
   ]
 };
