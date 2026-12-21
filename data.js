@@ -1,6 +1,6 @@
 window.julelopet = {
   "year": 2026,
-  "updatedAt": "2026-12-21T10:50:06+02:00",
+  "updatedAt": "2026-12-21T12:50:09+02:00",
   "participants": [
     {
       "name": "Christina Nilsen",
@@ -945,6 +945,30 @@ window.julelopet = {
     {
       "name": "Sara Nystrøm Olsen",
       "start": "11:08"
+    },
+    {
+      "name": "Jørgen Jakobsson",
+      "start": "10:50"
+    },
+    {
+      "name": "Kaja Ellingsen",
+      "start": "11:02"
+    },
+    {
+      "name": "Kjell Øygard",
+      "start": "10:55"
+    },
+    {
+      "name": "Ingrid Thorsnæs Øygard",
+      "start": "10:50"
+    },
+    {
+      "name": "Pål Salvesen",
+      "start": "10:40"
+    },
+    {
+      "name": "Magnus Thorsnæs Øygard",
+      "start": "10:40"
     }
   ],
   "donations": [
@@ -958,7 +982,7 @@ window.julelopet = {
     },
     {
       "year": 2026,
-      "total": 27808
+      "total": 28308
     }
   ]
 };
