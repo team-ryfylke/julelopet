@@ -1,6 +1,6 @@
 window.julelopet = {
   "year": 2026,
-  "updatedAt": "2026-12-20T10:50:06+01:00",
+  "updatedAt": "2026-12-21T10:41:10+02:00",
   "participants": [
     {
       "name": "Christina Nilsen",
@@ -857,6 +857,90 @@ window.julelopet = {
     {
       "name": "Ragnar Aga",
       "start": "11:03"
+    },
+    {
+      "name": "Hanne Skou Jørgensen",
+      "start": "11:00"
+    },
+    {
+      "name": "Hanne Skou Jørgensen",
+      "start": "11:00"
+    },
+    {
+      "name": "Awais Afzal",
+      "start": "10:40"
+    },
+    {
+      "name": "Lasse Nordhus",
+      "start": "11:00"
+    },
+    {
+      "name": "Jarle Rossavik",
+      "start": "10:55"
+    },
+    {
+      "name": "Jakob Ristesund",
+      "start": "11:07"
+    },
+    {
+      "name": "Erlend Aano",
+      "start": "11:04"
+    },
+    {
+      "name": "Elliot Aano",
+      "start": "11:04"
+    },
+    {
+      "name": "August Eikill",
+      "start": "11:00"
+    },
+    {
+      "name": "Maren Sæther",
+      "start": "10:45"
+    },
+    {
+      "name": "Therese skeie",
+      "start": "11:10"
+    },
+    {
+      "name": "Ciljan Husvæg",
+      "start": "10:45"
+    },
+    {
+      "name": "Bjørn Enoksen Ristesund",
+      "start": "10:50"
+    },
+    {
+      "name": "Torbjørg Ristesund",
+      "start": "10:50"
+    },
+    {
+      "name": "Silje Tangen Gundersen",
+      "start": "10:53"
+    },
+    {
+      "name": "Stine Olsen",
+      "start": "11:00"
+    },
+    {
+      "name": "Anders Sakseid",
+      "start": "11:04"
+    },
+    {
+      "name": "Endre Årthun",
+      "start": "11:07"
+    },
+    {
+      "name": "Tarald Wærness",
+      "start": "11:09"
+    },
+    {
+      "name": "Rolf Tore Sande",
+      "start": "10:55"
+    },
+    {
+      "name": "Erik Lysholm",
+      "start": "11:08"
     }
   ],
   "donations": [
@@ -870,7 +954,7 @@ window.julelopet = {
     },
     {
       "year": 2026,
-      "total": 24847
+      "total": 27608
     }
   ]
 };
