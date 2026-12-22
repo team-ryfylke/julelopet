@@ -1,6 +1,6 @@
 window.julelopet = {
   "year": 2026,
-  "updatedAt": "2026-12-22T21:50:07+01:00",
+  "updatedAt": "2026-12-22T22:50:26+01:00",
   "participants": [
     {
       "name": "Christina Nilsen",
@@ -1121,6 +1121,10 @@ window.julelopet = {
     {
       "name": "Eirik Larsson",
       "start": "10:50"
+    },
+    {
+      "name": "Martin Andersen",
+      "start": "11:00"
     }
   ],
   "donations": [
@@ -1134,7 +1138,7 @@ window.julelopet = {
     },
     {
       "year": 2026,
-      "total": 32358
+      "total": 32408
     }
   ]
 };
