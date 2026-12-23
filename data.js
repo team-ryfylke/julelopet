@@ -1,6 +1,6 @@
 window.julelopet = {
   "year": 2026,
-  "updatedAt": "2026-12-23T11:50:18+01:00",
+  "updatedAt": "2026-12-23T15:50:22+01:00",
   "participants": [
     {
       "name": "Christina Nilsen",
@@ -1193,6 +1193,94 @@ window.julelopet = {
     {
       "name": "Marte Halvorsen",
       "start": "10:45"
+    },
+    {
+      "name": "Therese massen",
+      "start": "10:50"
+    },
+    {
+      "name": "Marita Haugland",
+      "start": "10:53"
+    },
+    {
+      "name": "Monja Harestad",
+      "start": "11:00"
+    },
+    {
+      "name": "Mia Vestbø",
+      "start": "10:40"
+    },
+    {
+      "name": "Marte Kvilhaug",
+      "start": "10:40"
+    },
+    {
+      "name": "Elena Thoresen",
+      "start": "10:40"
+    },
+    {
+      "name": "Oddmund Olav Aasen",
+      "start": "11:00"
+    },
+    {
+      "name": "Ingrid Engevik",
+      "start": "10:40"
+    },
+    {
+      "name": "Emma Hamill-keays",
+      "start": "11:05"
+    },
+    {
+      "name": "Bethan Hamill-keays",
+      "start": "11:05"
+    },
+    {
+      "name": "Jackie Hamill-keays",
+      "start": "10:25"
+    },
+    {
+      "name": "Ole Petter Myhre",
+      "start": "11:05"
+    },
+    {
+      "name": "Linus Fleischmann Salomonsen",
+      "start": "11:06"
+    },
+    {
+      "name": "Siri Fleischmann",
+      "start": "10:50"
+    },
+    {
+      "name": "Emil Fleischmann Salomonsen",
+      "start": "10:50"
+    },
+    {
+      "name": "Lars Rosvoll",
+      "start": "10:40"
+    },
+    {
+      "name": "Carl Christian Ellingsen",
+      "start": "11:03"
+    },
+    {
+      "name": "Helene Grini",
+      "start": "11:00"
+    },
+    {
+      "name": "Asle Grude",
+      "start": "10:50"
+    },
+    {
+      "name": "Jon Kåre Askeland Olsen",
+      "start": "10:50"
+    },
+    {
+      "name": "Henrik Dirdal",
+      "start": "10:50"
+    },
+    {
+      "name": "Inger Helene Dirdal",
+      "start": "10:50"
     }
   ],
   "donations": [
@@ -1206,7 +1294,7 @@ window.julelopet = {
     },
     {
       "year": 2026,
-      "total": 34108
+      "total": 37408
     }
   ]
 };
