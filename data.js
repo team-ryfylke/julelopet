@@ -1,6 +1,6 @@
 window.julelopet = {
   "year": 2026,
-  "updatedAt": "2026-12-23T16:50:22+01:00",
+  "updatedAt": "2026-12-23T19:50:09+01:00",
   "participants": [
     {
       "name": "Christina Nilsen",
@@ -1305,6 +1305,114 @@ window.julelopet = {
     {
       "name": "Olav Hodneland",
       "start": "10:52"
+    },
+    {
+      "name": "Heine Madland",
+      "start": "10:55"
+    },
+    {
+      "name": "Hans Utistog",
+      "start": "10:59"
+    },
+    {
+      "name": "Emilia Lagergren Utistog",
+      "start": "10:59"
+    },
+    {
+      "name": "Jarle Lea",
+      "start": "11:00"
+    },
+    {
+      "name": "Tommy Bårdsen",
+      "start": "11:00"
+    },
+    {
+      "name": "Anna Isaksen",
+      "start": "10:40"
+    },
+    {
+      "name": "Theodor Jaarvik",
+      "start": "11:00"
+    },
+    {
+      "name": "Anders Jaarvik",
+      "start": "11:00"
+    },
+    {
+      "name": "Håkon Åmild",
+      "start": "11:07"
+    },
+    {
+      "name": "Atle Andersen",
+      "start": "10:55"
+    },
+    {
+      "name": "Alma Andersen",
+      "start": "10:55"
+    },
+    {
+      "name": "Vetle Leivdal Torp",
+      "start": "11:08"
+    },
+    {
+      "name": "Christine Funtek",
+      "start": "10:50"
+    },
+    {
+      "name": "Niels Henrik Aase",
+      "start": "11:06"
+    },
+    {
+      "name": "Jan Hauge",
+      "start": "10:57"
+    },
+    {
+      "name": "Kjetil Samuelsen",
+      "start": "11:02"
+    },
+    {
+      "name": "Nicolai Nyman-Samuelsen",
+      "start": "11:06"
+    },
+    {
+      "name": "Håvard Landråk",
+      "start": "11:05"
+    },
+    {
+      "name": "Seline Skjørvestad",
+      "start": "10:50"
+    },
+    {
+      "name": "Siri Skjørvestad",
+      "start": "10:50"
+    },
+    {
+      "name": "Stian Skjørvestad",
+      "start": "11:05"
+    },
+    {
+      "name": "Sander Skjørvestad",
+      "start": "11:05"
+    },
+    {
+      "name": "Tobias Baustad",
+      "start": "11:02"
+    },
+    {
+      "name": "Alva Marie Tallaksen",
+      "start": "10:50"
+    },
+    {
+      "name": "Eli Lundberg Thomassen",
+      "start": "10:45"
+    },
+    {
+      "name": "Mille Lundberg Foder",
+      "start": "10:45"
+    },
+    {
+      "name": "Maren Dagmar Halvorsen",
+      "start": "10:50"
     }
   ],
   "donations": [
@@ -1318,7 +1426,7 @@ window.julelopet = {
     },
     {
       "year": 2026,
-      "total": 37958
+      "total": 41019
     }
   ]
 };
